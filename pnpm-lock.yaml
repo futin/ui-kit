@@ -33,8 +33,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       release-kit:
-        specifier: github:futin/release-kit#v1.4.0
-        version: https://codeload.github.com/futin/release-kit/tar.gz/2d267373d206ba5ea7012f6bf6d945abd85202a3
+        specifier: github:futin/release-kit#v1.5.0
+        version: https://codeload.github.com/futin/release-kit/tar.gz/05f1e64f69a65b50e97df1c2c0d877a62e555e7c
       tsx:
         specifier: 4.23.15
         version: 4.23.15
@@ -688,8 +688,8 @@ packages:
     resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
 
-  release-kit@https://codeload.github.com/futin/release-kit/tar.gz/2d267373d206ba5ea7012f6bf6d945abd85202a3:
-    resolution: {gitHosted: true, integrity: sha512-RfedYmU5uK+e/6sfA4LhR94x7GNlIUnzIxnqMBS8u4GKVqKFZX9Z388ppugn3kMzhASxKDzKxaYhoMsrqZkUkA==, tarball: https://codeload.github.com/futin/release-kit/tar.gz/2d267373d206ba5ea7012f6bf6d945abd85202a3}
+  release-kit@https://codeload.github.com/futin/release-kit/tar.gz/05f1e64f69a65b50e97df1c2c0d877a62e555e7c:
+    resolution: {gitHosted: true, integrity: sha512-1B2teTkIYkk584Vo/ak1tDhsDG0CBzSpl/K3aiqaGex0V6vk3hjx0E7wAyUGADKGex8NiRnie2sPSpxXk2gyoA==, tarball: https://codeload.github.com/futin/release-kit/tar.gz/05f1e64f69a65b50e97df1c2c0d877a62e555e7c}
     version: 0.0.0
     engines: {node: '>=22'}
 
@@ -1249,7 +1249,7 @@ snapshots:
 
   react@19.3.1: {}
 
-  release-kit@https://codeload.github.com/futin/release-kit/tar.gz/2d267373d206ba5ea7012f6bf6d945abd85202a3: {}
+  release-kit@https://codeload.github.com/futin/release-kit/tar.gz/05f1e64f69a65b50e97df1c2c0d877a62e555e7c: {}
 
   require-from-string@2.0.2: {}
 
